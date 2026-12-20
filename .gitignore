@@ -1,0 +1,36 @@
+# Environment and credentials
+.env
+.env.*
+!.env.example
+secrets/
+gcp-secrets/
+*.pem
+*.key
+*credentials*.json
+*service-account*.json
+orders-gcs-writer.json
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Airflow
+logs/
+airflow.db
+airflow.cfg
+webserver_config.py
+
+# Local data
+*.parquet
+*.db
+
+# System and IDE
+.DS_Store
+.vscode/
+.idea/
+
+# Nested repositories
+.git/

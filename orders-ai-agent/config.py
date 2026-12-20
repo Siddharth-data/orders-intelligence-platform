@@ -1,0 +1,18 @@
+import os
+from dotenv import load_dotenv
+
+load_dotenv()
+
+AIRFLOW_BASE_URL = os.getenv("AIRFLOW_BASE_URL")
+AIRFLOW_USERNAME = os.getenv("AIRFLOW_USERNAME")
+AIRFLOW_PASSWORD = os.getenv("AIRFLOW_PASSWORD")
+AIRFLOW_DAG_ID = os.getenv("AIRFLOW_DAG_ID")
+
+OLLAMA_BASE_URL = os.getenv("OLLAMA_BASE_URL")
+OLLAMA_MODEL = os.getenv("OLLAMA_MODEL")
+
+SOURCE_API_BASE_URL = os.getenv("SOURCE_API_BASE_URL")
+
+GCP_PROJECT_ID = os.getenv("GCP_PROJECT_ID")
+BIGQUERY_DATASET = os.getenv("BIGQUERY_DATASET")
+BIGQUERY_TABLE = os.getenv("BIGQUERY_TABLE")

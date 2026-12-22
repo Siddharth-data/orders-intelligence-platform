@@ -29,7 +29,7 @@ def records(day, field, warehouse=False):
 
 
 # Only replace external reads. Keep the real validation and graph execution.
-agent.llm_with_tools = agent.llm.bind_tools(agent.tools, reasoning=False, num_predict=300)
+agent.llm_with_tools = agent.llm.model_copy(update={"reasoning": False, "num_predict": 300}).bind_tools(agent.tools)
 agent.get_pipeline_status = status
 agent.get_failed_tasks = failures
 validation.get_expected_order_ids = records

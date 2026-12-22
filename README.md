@@ -1,5 +1,9 @@
 # Orders Intelligence Platform
 
+[Run the operations agent in Google Colab](https://colab.research.google.com/github/Siddharth-data/orders-intelligence-platform/blob/main/demo.ipynb) · [Architecture](#system-architecture)
+
+Choose **Runtime → Run all** in a fresh CPU runtime. The demo downloads Ollama and Qwen3 and uses synthetic order records. No cloud credentials are needed. For local use with the dependencies and Ollama installed, run `python demo.py` from `orders-ai-agent`.
+
 ### End-to-End Data Engineering | Change Data Capture | Agentic AI
 
 An end-to-end data engineering platform that transforms transactional order data into actionable business insights through incremental ingestion, distributed data processing, cloud warehousing and AI-powered operational monitoring.
